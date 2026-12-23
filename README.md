@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopSphere – Enterprise E-Commerce Platform
 
 A full-stack, production-oriented e-commerce platform built with **ASP.NET Core 8 Web API (Clean Architecture)**, **Entity Framework Core 8 + SQL Server**, and **Angular 19 (Standalone Components)**.
@@ -56,3 +57,6 @@ dotnet test tests/ShopSphere.IntegrationTests/ShopSphere.IntegrationTests.csproj
 - [Deployment & Migrations Guide](docs/deployment.md)
 - [Environment Template](.env.example)
 
+=======
+# ShopSphere
+>>>>>>> 094ca6f5aef37898821dfc8670beb5cfc61b8bce
