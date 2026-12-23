@@ -1,0 +1,32 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+logs/
+TestResults/
+coverage/
+
+# Secrets & local overrides
+appsettings.Local.json
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Node / Angular
+frontend/shopsphere-ui/node_modules/
+frontend/shopsphere-ui/dist/
+frontend/shopsphere-ui/.angular/
+frontend/shopsphere-ui/coverage/
+
+# Uploads (local dev file storage)
+wwwroot/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+

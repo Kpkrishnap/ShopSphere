@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>ShopSphere.Domain</RootNamespace>
+    <AssemblyName>ShopSphere.Domain</AssemblyName>
+  </PropertyGroup>
+
+</Project>
+

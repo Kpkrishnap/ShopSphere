@@ -1,0 +1,16 @@
+using ShopSphere.Domain.Common;
+
+namespace ShopSphere.Domain.Entities.Auditing;
+
+public class AuditLog : BaseEntity
+{
+    public Guid? UserId { get; set; }
+    public string? UserEmail { get; set; }
+    public string Action { get; set; } = string.Empty;
+    public string EntityName { get; set; } = string.Empty;
+    public string? EntityId { get; set; }
+    public string? IpAddress { get; set; }
+    public string? MetadataJson { get; set; }
+    public DateTimeOffset Timestamp { get; set; } = DateTimeOffset.UtcNow;
+}
+
